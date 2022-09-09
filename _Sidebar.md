@@ -8,7 +8,7 @@ Getting Started
 Supported APIs
 
 * [PayPal](https://github.com/BlackByted/DsError/wiki/PayPal-Soported)
-* Stripe
+* [Stripe](https://github.com/BlackByted/DsError/wiki/Stripe-Soported)
 
 supported languages
 
