@@ -9,3 +9,7 @@ Supported APIs
 
 * PayPal
 * Stripe
+
+supported languages
+
+* Valid Lenguages
