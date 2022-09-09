@@ -12,4 +12,4 @@ Supported APIs
 
 supported languages
 
-* Valid Lenguages
+* [Lenguages](https://github.com/BlackByted/DsError/wiki/Lenguages-Soported)
