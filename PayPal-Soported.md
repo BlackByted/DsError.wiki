@@ -2,5 +2,8 @@ It is important to understand that DsError is not the implementation of the `Pay
 
 ## Documentation
 
-* [Api PayPal](https://github.com/paypal/PayPal-PHP-SDK)
 * [PayPal Documentation](https://developer.paypal.com/api/rest/responses/)
+
+## APi
+
+* [Api PayPal](https://github.com/paypal/PayPal-PHP-SDK)
