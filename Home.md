@@ -4,7 +4,7 @@ In this wiki, we will talk about the installation and its use to obtain the desc
 ***
 First Step
 
-* install Dserror
+* [Install Dserror](https://github.com/BlackByted/DsError/wiki/Installation-DsError)
 
 ***
 Status
