@@ -7,7 +7,7 @@ Getting Started
 
 Supported APIs
 
-* PayPal
+* [PayPal](https://github.com/BlackByted/DsError/wiki/PayPal-Soported)
 * Stripe
 
 supported languages
