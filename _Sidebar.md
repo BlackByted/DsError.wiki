@@ -9,6 +9,10 @@ Supported APIs
 
 * [PayPal](https://github.com/BlackByted/DsError/wiki/PayPal-Soported)
 * [Stripe](https://github.com/BlackByted/DsError/wiki/Stripe-Soported)
+* Braintree
+* NMI
+* Square
+* Authorize
 
 supported languages
 
